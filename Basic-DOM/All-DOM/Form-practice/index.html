@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+        }
+
+        input {
+            display: block;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        #container {
+            height: 100%;
+            padding: 20px;
+            background-color: pink;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .box {
+            border: 2px solid green;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-top: 10px;
+            margin-left: 5px;
+        }
+
+        .pecture {
+            width: 40px;
+            height: 40px;
+            background-color: yellow;
+            border-radius: 50%;
+            margin-bottom: 5px;
+            overflow: hidden;
+        }
+
+        .pecture img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .box h4 {
+            margin-top: 5px;
+        }
+
+        .box h5 {
+            font-size: 17px;
+            margin-top: 6px;
+        }
+
+        /* ............................................ */
+        /* ............................................ */
+        #first-div {
+            width: 300px;
+            height: 300px;
+            background-color: red;
+        }
+
+        body {
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* ............................................... */
+        /* ............................................... */
+        #mouseMove {
+            width: 200px;
+            height: 200px;
+            background-color: yellow;
+            border-radius: 50%;
+            position: absolute;
+            transition: all cubic-bezier(0.19, 1, 0.22, 1) .3s;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="container">
+        <h3>Fill the form and show data</h3>
+        <form action="#">
+            <input type="text" placeholder="Profile pic">
+            <input type="text" placeholder="Name">
+            <input type="text" placeholder="City">
+            <input type="text" placeholder="Education">
+            <input type="submit">
+        </form>
+    </div>
+
+    <!-- .......................................... -->
+    <!-- .......................................... -->
+    <h3>Mouseover to change the color and mouseout to defaut color</h3>
+    <div id="first-div"></div>
+
+    <!-- ............................................. -->
+    <!-- ............................................. -->
+    <h3>Mousemove</h3>
+    <div id="mouseMove"></div>
+
+
+    <script src="form-practice.js"></script>
+</body>
+
+</html>

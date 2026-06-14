@@ -1,0 +1,54 @@
+Task 1: Array & Object Manipulation
+Problem: You have an array of students:
+
+const students = [
+  { name: 'Ali', marks: [70, 80, 90] },
+  { name: 'Sara', marks: [85, 95, 100] },
+  { name: 'Ahmed', marks: [50, 60, 70] }
+];
+Requirements:
+Create a function calculateAverageMarks to compute the average marks for each student.
+Return an array of student names who scored above 80 on average.
+============================================================================>
+Task 2: String & Algorithm Challenge
+Problem: Write a function findLongestSubstring(str) that finds the length of the longest substring without repeating characters.
+Example:
+
+findLongestSubstring("abcabcbb"); // Output: 3 ("abc")
+findLongestSubstring("bbbbb");    // Output: 1 ("b")
+
+===========================================================================>
+
+Task 3: DOM & Event Handling
+Problem: Create a dynamic To-Do list:
+An input box and a button.
+On clicking the button, add the task to a list below.
+Each task should have a "Delete" button to remove it from the list.
+
+===================================================================
+
+Task 4: Async & API Handling
+Problem: Fetch posts from JSONPlaceholder API
+ using fetch.
+Display the title of the first 10 posts in the console.
+Create a function getPostById(id) that returns a single post by id.
+Handle errors if the API fails.
+
+===================================================================
+
+Task 5: Advanced ES6 & Functional Programming
+Problem: Given an array of transactions:
+
+const transactions = [
+  { type: 'income', amount: 1000 },
+  { type: 'expense', amount: 200 },
+  { type: 'income', amount: 500 },
+  { type: 'expense', amount: 300 }
+];
+Requirements:
+Compute total income, total expense, and balance.
+Use ES6+ features like reduce, destructuring, and template literals to output:
+
+Total Income: 1500
+Total Expense: 500
+Balance: 1000
